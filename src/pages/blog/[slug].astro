@@ -2,22 +2,22 @@
 import Layout from '@/layouts/Layout.astro';
 import FormattedDate from '@/components/blog/FormattedDate.astro';
 import TableOfContents from '@/components/blog/TableOfContents.astro';
-import { getCollection } from 'astro:content';
+import { getCollection, render } from 'astro:content';
 import type { CollectionEntry } from 'astro:content';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => data.state !== 'draft');
   return posts.map((post) => ({
-    params: { slug: post.slug },
+    params: { slug: post.id },
     props: post,
   }));
 }
 
 const post = Astro.props as CollectionEntry<'blog'>;
-const { Content, headings } = await post.render();
+const { Content, headings } = await render(post);
 
 // Calculate reading time (~200 words per minute)
-const wordCount = post.body.split(/\s+/).length;
+const wordCount = (post.body ?? '').split(/\s+/).length;
 const readingTime = Math.ceil(wordCount / 200);
 ---
 
