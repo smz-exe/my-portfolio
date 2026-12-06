@@ -100,22 +100,17 @@ import profileImage from '@/assets/about/profile.png';
       </h2>
       <div class="space-y-6">
         <TimelineEntry
-          title="Software Engineer Intern"
-          date="Apr 2026-Present"
+          title="Software Engineering Intern"
+          date="Apr 2026-Jul 2026"
           organization="LayerX"
-          description="Building an AI-agent workflow application."
+          borderColor="border-neutral-800"
+          description="Designed and shipped Agent Inbox, a human-in-the-loop task-management feature for enterprise AI workflows. Delivered the feature end-to-end across PostgreSQL, Python/FastAPI, and TypeScript/React, including tests. Investigated a development-environment slowdown and resolved the underlying database connection-management issue."
         />
         <TimelineEntry
-          title="Software Engineer Intern"
+          title="Engineering Lead"
           date="Sep 2025-Present"
-          organization="Pracareer"
-          description='Full-stack development with Next.js and NestJS, collaborating closely with the business team. Contributed to MVP launch of <a href="https://unicorncareer.jp/" target="_blank" rel="noopener noreferrer" class="text-neutral-400 underline transition-colors hover:text-accent">unicorncareer.jp</a> and continue iterating based on user feedback.'
-        />
-        <TimelineEntry
-          title="XAI Research"
-          date="Jan 2025-Present"
-          organization="Computational Science Lab."
-          description="Investigating DNN interpretability through analysis of internal representations, model parameters, and information flow quantified via Mutual Information."
+          organization="PRACAREER"
+          description='Launched the MVP of <a href="https://unicorncareer.jp/" target="_blank" rel="noopener noreferrer" class="text-neutral-400 underline transition-colors hover:text-accent">Unicorn Career</a>, a student recruiting platform, in October 2025 using Next.js and NestJS. Continue to lead development, working with business teammates to define requirements and make technical decisions. Refactored the backend using hexagonal architecture and introduced generated TypeScript API types and hooks.'
         />
         <TimelineEntry
           title="Software Engineer Intern"
@@ -123,6 +118,30 @@ import profileImage from '@/assets/about/profile.png';
           organization="Conico"
           borderColor="border-neutral-800"
           description='Shipped <a href="https://sst.sendenkaigi.com/" target="_blank" rel="noopener noreferrer" class="text-neutral-400 underline transition-colors hover:text-accent">sst.sendenkaigi.com</a> as part of a cross-functional team. Developed frontend features with Next.js, implemented API integration layers, and contributed to Hono backend services.'
+        />
+      </div>
+    </div>
+
+    <!-- Research Section -->
+    <div class="mb-16">
+      <h2
+        class="mb-6 flex items-center gap-2 font-mono text-xs tracking-wider text-neutral-500 uppercase"
+      >
+        <span class="text-cyan-400">#</span> Research
+      </h2>
+      <div class="space-y-6">
+        <TimelineEntry
+          title="Sparsity and Circuit Structure in Transformers"
+          date="Apr 2026-Present"
+          organization="Computational Science Lab., Keio University"
+          description="Investigate how activation and weight sparsity shape computational circuits in Transformers. Implement circuit-pruning and activation-patching experiments in Python/PyTorch to compare circuits across tasks and assess whether they preserve the original models' internal computations."
+        />
+        <TimelineEntry
+          title="Interpretability and Information Flow in Neural Networks"
+          date="Jan 2025-Mar 2026"
+          organization="Computational Science Lab., Keio University"
+          borderColor="border-neutral-800"
+          description="Analyzed speech-recognition and image-classification networks using input optimization, temporal masking, and mutual information estimation (MINE). Found class-dependent temporal sensitivity and distinct compression patterns."
         />
       </div>
     </div>
